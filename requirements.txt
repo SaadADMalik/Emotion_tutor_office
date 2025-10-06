@@ -1,0 +1,13 @@
+torch
+torchvision
+transformers
+deepface
+openai-whisper
+pyttsx3
+coqui-tts
+streamlit
+pydub
+opencv-python
+pytest
+wandb
+matplotlib
